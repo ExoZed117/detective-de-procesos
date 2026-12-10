@@ -1,0 +1,23 @@
+﻿# ---------------------------------------------------------------
+# Este proyecto es 100% FRONTEND (JavaScript / React). No usa Python
+# ni ningun backend, por lo que NO hay paquetes de pip que instalar.
+#
+# Las dependencias reales estan en package.json y se instalan con:
+#     npm install
+#
+# Requisito: Node.js 18 o superior (probado con Node 26).
+#
+# Dependencias de ejecucion (package.json > dependencies):
+#   react@^19.3.1
+#   react-dom@^19.3.1
+#   react-router-dom@^7.18.7
+#   chart.js@^4.6.3
+#
+# Dependencias de desarrollo (package.json > devDependencies):
+#   vite@^7.3.8
+#   @vitejs/plugin-react@^5.2.0
+#
+# El modelo de NLP (TF-IDF + Naive Bayes) y el detector de anomalias
+# (z-score) estan implementados desde cero en JavaScript: no se usa
+# ninguna libreria de machine learning.
+# ---------------------------------------------------------------

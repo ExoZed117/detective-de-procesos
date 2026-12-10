@@ -1,0 +1,25 @@
+{
+  "name": "detective-de-procesos",
+  "version": "1.0.0",
+  "description": "EduSO - Detective de Procesos: juego educativo con NLP (TF-IDF + Naive Bayes) y detección de anomalías en series de tiempo. 100% frontend.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "evaluar": "node scripts/evaluar.mjs",
+    "evaluar:anomalias": "node scripts/evaluar-anomalias.mjs",
+    "probar:juego": "node scripts/probar-juego.mjs"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.2.0",
+    "vite": "^7.3.8"
+  }
+}
